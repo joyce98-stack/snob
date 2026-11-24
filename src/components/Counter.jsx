@@ -6,7 +6,7 @@ function Counter() {
     function btnClicked(){
         console.log(myNumber)
         // alert(myNumber)
-        setMyNumber(x => x+5)
+        setMyNumber(x => x+3)
     }
     return (
         <>
